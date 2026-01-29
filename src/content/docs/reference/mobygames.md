@@ -17,7 +17,7 @@ The Moby Games API offers metadata for games across all platforms, from retro to
 
 **As of September 2024, the API key is no longer free.**
 
-Consider using [Giant Bomb](/reference/giantbomb/) or [Steam](/reference/steam/) as alternatives for game metadata.
+Consider using [Giant Bomb](/obsidian-media-db-plugin-docs/reference/giantbomb/) or [Steam](/obsidian-media-db-plugin-docs/reference/steam/) as alternatives for game metadata.
 
 ## Authentication
 
